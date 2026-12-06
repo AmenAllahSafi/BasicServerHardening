@@ -32,8 +32,7 @@ Then run it as `root`:
 
 ## Want to do it manually?
 
-If you want to understand every step in detail or do it yourself, check out the manual guide in the main document, or head over to `IwantToParctice.md` to spin up a test VM and pra/BasicServerHardening$ ls
-Basic_linux_server_hardening.md  IwantToParctice.md  README.md  setup.shctice safely.
+If you want to understand every step in detail or do it yourself, check out the manual guide in the main document, or head over to `IwantToParctice.md` to spin up a test VM then to `Basic_linux_server_hardening.md` to practice safely.
 
 ## Support
 
