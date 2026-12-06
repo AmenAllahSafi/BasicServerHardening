@@ -3,10 +3,10 @@
 Download the Debian `.qcow2` image directly to your machine:
 
 ```bash
-wget -O debian.qcow2 "https://cdimage.debian.org/cdimage/cloud/trixie/latest/debian-13-nocloud-arm64.qcow2"
+wget -O debian.qcow2 "https://cdimage.debian.org/cdimage/cloud/trixie/latest/debian-13-nocloud-amd64.qcow2"
 ```
 
-*(Or [click here to download via browser](https://cdimage.debian.org/cdimage/cloud/trixie/latest/debian-13-nocloud-arm64.qcow2).)*
+*(Or [click here to download via browser](https://cdimage.debian.org/cdimage/cloud/trixie/latest/debian-13-nocloud-amd64.qcow2).)*
 
 ---
 
