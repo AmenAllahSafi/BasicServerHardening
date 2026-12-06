@@ -9,8 +9,7 @@ Assuming you are logged into a fresh Debian-based server as `root`, this script 
 1. **Checks your OS:** Displays your distro name and version codename so you know what repositories to search for.
 2. **Backs up & updates `sources.list`:** Safely backs up your current `sources.list` and lets you paste your official repository lines directly into it.
 3. **Updates & installs packages:** Runs `apt update` and `apt upgrade`, then installs `ufw`, `openssh-server`, and `sudo` automatically without pop-up interruptions.
-4. **Creates a superuser:** Asks for a username, sets up the user with `adduser`, and adds t/BasicServerHardening$ ls
-   Basic_linux_server_hardening.md  IwantToParctice.md  README.md  setup.shhem to the `sudo` group.
+4. **Creates a superuser:** Asks for a username, sets up the user with `adduser`, and adds them the `sudo` group.
 5. **Secures root:** Prompts you to set a password for the `root` account (and retries automatically if you make a typo).
 6. **Enables SSH & UFW:** Starts the SSH service, allows port `22/tcp` through the firewall so you don't get locked out, and enables `ufw`.
 
@@ -32,7 +31,7 @@ Then run it as `root`:
 
 ## Want to do it manually?
 
-If you want to understand every step in detail or do it yourself, check out the manual guide in the main document, or head over to `IwantToParctice.md` to spin up a test VM then to `Basic_linux_server_hardening.md` to practice safely.
+If you want to understand every step in detail or do it yourself, check out the manual guide in the main document, or head over to `IwantToParctice.md` to spin up a test VM then head to `Basic_linux_server_hardening.md` to practice safely.
 
 ## Support
 
