@@ -36,9 +36,9 @@ VMware requires the disk to be converted to `.vmdk` format first.
    qemu-img convert -f qcow2 -O vmdk debian.qcow2 debian.vmdk
    ```
 
-2. ```
+2. 
    VMwareOpen VMware and click **Create a New Virtual Machine** > **Custom (Advanced)**.
-   ```
+   
 
 3. Select **I will install the operating system later**, then choose **Linux** > **Debian 64-bit**.
 
